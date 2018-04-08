@@ -1,0 +1,1 @@
+{{ #FollowerInfo }} {{#IsFollower }} Длительность фоллова - {{FollowerDuration }} {{/IsFollower }} {{ /FollowerInfo }}
