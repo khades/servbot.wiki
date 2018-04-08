@@ -1,3 +1,4 @@
+```
 {{ #AddSongRequest }}
 	{{ #Offline }} Стрим оффлайн {{ /Offline }} 
 	{{ #PlaylistIsFull }} Плейлист заполнен {{ /PlaylistIsFull }}
@@ -10,5 +11,5 @@
 	{{ #TooLittleViews }} Слишком мало просмотров {{ /TooLittleViews }}
 	{{ #MoreDislikes }} Дизлайков больше чем лайков {{ /MoreDislikes }}
 	{{ #Success }}  Трек {{ Title }} длительностью {{ LengthStr }} добавлен {{ /Success }}
-	
 {{ /AddSongRequest}}
+```
